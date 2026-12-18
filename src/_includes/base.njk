@@ -1,0 +1,36 @@
+{%- set b = site.brands[brand] -%}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ title }}</title>
+    <link rel="icon" type="image/png" href="{{ b.root }}{{ b.favicon }}">
+
+    <!-- DM SANS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ b.root }}css/global.css">
+{%- if css %}
+    <link rel="stylesheet" href="{{ b.root }}css/pages/{{ css }}.css">
+{%- endif %}
+</head>
+
+<body class="theme-{{ brand }}" data-root="{{ b.root }}" data-brand="{{ b.name }}">
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+{% include "header.njk" %}
+
+{{ content | safe }}
+
+{% include "footer.njk" %}
+
+<script src="{{ b.root }}js/site.js"></script>
+{%- if js %}
+<script src="{{ b.root }}js/pages/{{ js }}.js"></script>
+{%- endif %}
+</body>
+</html>

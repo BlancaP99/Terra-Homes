@@ -1,0 +1,27 @@
+{# Header y menú móvil comunes a todas las páginas. Los enlaces salen de src/_data/site.js #}
+<nav class="mob-nav" id="mob-nav" aria-label="Menú">
+    <button class="mob-close" id="mob-close" aria-label="Cerrar menú">&times;</button>
+{%- for item in site.nav %}
+    <a href="{{ item.href }}">{{ item.label }}</a>
+{%- endfor %}
+</nav>
+
+<header class="hd{% if overlay %} hd--overlay{% endif %}">
+    <div class="nav">
+        <a href="index.html" aria-label="{{ b.name }} inicio">
+            <img class="nav-logo" src="{{ b.root }}{{ b.logo }}" alt="{{ b.logoAlt }}">
+        </a>
+
+        <ul class="nav-links">
+{%- for item in site.nav %}
+            <li><a href="{{ item.href }}"{% if page.fileSlug == item.key %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+{%- endfor %}
+        </ul>
+
+        <button class="nav-ham" id="nav-ham" aria-label="Abrir menú" aria-controls="mob-nav" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>

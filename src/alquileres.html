@@ -1,0 +1,252 @@
+---
+title: "Alquileres – Terra Homes"
+css: "alquileres"
+js: "alquileres"
+---
+
+    <main id="contenido">
+
+        <!-- TITLE -->
+        <section class="page-head">
+            <div class="wrap">
+                <h1 class="page-title">Rentals</h1>
+            </div>
+        </section>
+
+        <!-- FILTERS -->
+        <section class="filters">
+            <div class="wrap">
+
+                <form class="filters-form" onsubmit="return false;">
+                    <div class="filters-grid-top">
+
+                        <div class="filter-group date-wrap">
+                            <label class="filter-label" for="checkin">Check-in</label>
+                            <input class="date-trigger" id="checkin" type="text" placeholder="dd/mm/yyyy" readonly data-calendar="checkin">
+                            <svg class="date-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M7 2v2H5a2 2 0 0 0-2 2v2h18V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm14 8H3v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V10z" />
+                            </svg>
+                        </div>
+
+                        <div class="filter-group date-wrap">
+                            <label class="filter-label" for="checkout">Check-out</label>
+                            <input class="date-trigger" id="checkout" type="text" placeholder="dd/mm/yyyy" readonly data-calendar="checkout">
+                            <svg class="date-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M7 2v2H5a2 2 0 0 0-2 2v2h18V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm14 8H3v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V10z" />
+                            </svg>
+                        </div>
+
+                        <div class="filter-group">
+                            <label class="filter-label" for="guests">Number of Guests</label>
+                            <select class="filter-select" id="guests">
+                                <option value=""></option>
+                                <option value="1">1 guest</option>
+                                <option value="2">2 guests</option>
+                                <option value="3">3 guests</option>
+                                <option value="4">4 guests</option>
+                                <option value="5">5+ guests</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="filters-grid">
+
+                        <div class="filter-group">
+                            <label class="filter-label" for="location">Location</label>
+                            <input class="filter-input" id="location" type="text">
+                        </div>
+
+                        <div class="filter-group">
+                            <label class="filter-label">Floor Area</label>
+                            <div class="range-row">
+                                <input class="filter-input" type="number" placeholder="Min">
+                                <input class="filter-input" type="number" placeholder="Max">
+                            </div>
+                        </div>
+
+                        <div class="filter-group">
+                            <label class="filter-label" for="bedrooms">Bedrooms</label>
+                            <select class="filter-select" id="bedrooms">
+                                <option value=""></option>
+                                <option value="1">1 bedroom</option>
+                                <option value="2">2 bedrooms</option>
+                                <option value="3">3 bedrooms</option>
+                                <option value="4">4 bedrooms</option>
+                                <option value="5">5+ bedrooms</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label class="filter-label">Price</label>
+                            <div class="range-row">
+                                <input class="filter-input" type="number" placeholder="Min €">
+                                <input class="filter-input" type="number" placeholder="Max €">
+                            </div>
+                        </div>
+
+                        <div class="filter-group">
+                            <label class="filter-label" for="reference">Reference No.</label>
+                            <input class="filter-input" id="reference" type="text">
+                        </div>
+
+                    </div>
+
+                    <div class="filters-actions">
+                        <button class="btn-outline" type="button">Advanced Search</button>
+                        <div></div>
+                        <button class="btn-outline" type="reset">Clear Filters</button>
+                    </div>
+                </form>
+
+            </div>
+        </section>
+
+        <!-- PROPERTIES -->
+        <section class="props">
+            <div class="wrap">
+
+                <div class="props-grid">
+
+                    <a href="inmueble-alquiler.html" class="prop-card">
+                        <p class="prop-loc">Barrio de Salamanca - Madrid</p>
+                        <div class="prop-photo">
+                            <img class="prop-img" src="imgs/casa-1.jpg" alt="Inmueble Salamanca" loading="lazy">
+                        </div>
+                        <div class="prop-specs">
+                            <span class="spec"><span class="spec-icon"><img src="imgs/HABITACION_BLANCO.png" alt=""></span>3</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/BAÑO_BLANCO.png" alt=""></span>2</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/METROS_BLANCO.png" alt=""></span>200m2</span>
+                            <span class="prop-price">3.200€/mes</span>
+                        </div>
+                    </a>
+
+                    <article class="prop-card">
+                        <p class="prop-loc">Jerónimos - Madrid</p>
+                        <div class="prop-photo">
+                            <img class="prop-img" src="imgs/casa-2.png" alt="Inmueble Jerónimos" loading="lazy">
+                        </div>
+                        <div class="prop-specs">
+                            <span class="spec"><span class="spec-icon"><img src="imgs/HABITACION_BLANCO.png" alt=""></span>3</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/BAÑO_BLANCO.png" alt=""></span>2</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/METROS_BLANCO.png" alt=""></span>200m2</span>
+                            <span class="prop-price">2.950€/mes</span>
+                        </div>
+                    </article>
+
+                    <article class="prop-card">
+                        <p class="prop-loc">Justicia - Madrid</p>
+                        <div class="prop-photo">
+                            <img class="prop-img" src="imgs/casa-3.jpg" alt="Inmueble Justicia" loading="lazy">
+                        </div>
+                        <div class="prop-specs">
+                            <span class="spec"><span class="spec-icon"><img src="imgs/HABITACION_BLANCO.png" alt=""></span>3</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/BAÑO_BLANCO.png" alt=""></span>2</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/METROS_BLANCO.png" alt=""></span>200m2</span>
+                            <span class="prop-price">4.100€/mes</span>
+                        </div>
+                    </article>
+
+                    <article class="prop-card">
+                        <p class="prop-loc">Barrio de Salamanca - Madrid</p>
+                        <div class="prop-photo">
+                            <img class="prop-img" src="imgs/casa-1.jpg" alt="Inmueble Salamanca" loading="lazy">
+                        </div>
+                        <div class="prop-specs">
+                            <span class="spec"><span class="spec-icon"><img src="imgs/HABITACION_BLANCO.png" alt=""></span>3</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/BAÑO_BLANCO.png" alt=""></span>2</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/METROS_BLANCO.png" alt=""></span>200m2</span>
+                            <span class="prop-price">3.200€/mes</span>
+                        </div>
+                    </article>
+
+                    <article class="prop-card">
+                        <p class="prop-loc">Jerónimos - Madrid</p>
+                        <div class="prop-photo">
+                            <img class="prop-img" src="imgs/casa-2.png" alt="Inmueble Jerónimos" loading="lazy">
+                        </div>
+                        <div class="prop-specs">
+                            <span class="spec"><span class="spec-icon"><img src="imgs/HABITACION_BLANCO.png" alt=""></span>3</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/BAÑO_BLANCO.png" alt=""></span>2</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/METROS_BLANCO.png" alt=""></span>200m2</span>
+                            <span class="prop-price">2.950€/mes</span>
+                        </div>
+                    </article>
+
+                    <article class="prop-card">
+                        <p class="prop-loc">Justicia - Madrid</p>
+                        <div class="prop-photo">
+                            <img class="prop-img" src="imgs/casa-3.jpg" alt="Inmueble Justicia" loading="lazy">
+                        </div>
+                        <div class="prop-specs">
+                            <span class="spec"><span class="spec-icon"><img src="imgs/HABITACION_BLANCO.png" alt=""></span>3</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/BAÑO_BLANCO.png" alt=""></span>2</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/METROS_BLANCO.png" alt=""></span>200m2</span>
+                            <span class="prop-price">4.100€/mes</span>
+                        </div>
+                    </article>
+
+                    <article class="prop-card">
+                        <p class="prop-loc">Barrio de Salamanca - Madrid</p>
+                        <div class="prop-photo">
+                            <img class="prop-img" src="imgs/casa-1.jpg" alt="Inmueble Salamanca" loading="lazy">
+                        </div>
+                        <div class="prop-specs">
+                            <span class="spec"><span class="spec-icon"><img src="imgs/HABITACION_BLANCO.png" alt=""></span>3</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/BAÑO_BLANCO.png" alt=""></span>2</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/METROS_BLANCO.png" alt=""></span>200m2</span>
+                            <span class="prop-price">3.200€/mes</span>
+                        </div>
+                    </article>
+
+                    <article class="prop-card">
+                        <p class="prop-loc">Jerónimos - Madrid</p>
+                        <div class="prop-photo">
+                            <img class="prop-img" src="imgs/casa-2.png" alt="Inmueble Jerónimos" loading="lazy">
+                        </div>
+                        <div class="prop-specs">
+                            <span class="spec"><span class="spec-icon"><img src="imgs/HABITACION_BLANCO.png" alt=""></span>3</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/BAÑO_BLANCO.png" alt=""></span>2</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/METROS_BLANCO.png" alt=""></span>200m2</span>
+                            <span class="prop-price">2.950€/mes</span>
+                        </div>
+                    </article>
+
+                    <article class="prop-card">
+                        <p class="prop-loc">Justicia - Madrid</p>
+                        <div class="prop-photo">
+                            <img class="prop-img" src="imgs/casa-3.jpg" alt="Inmueble Justicia" loading="lazy">
+                        </div>
+                        <div class="prop-specs">
+                            <span class="spec"><span class="spec-icon"><img src="imgs/HABITACION_BLANCO.png" alt=""></span>3</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/BAÑO_BLANCO.png" alt=""></span>2</span>
+                            <span class="spec"><span class="spec-icon"><img src="imgs/METROS_BLANCO.png" alt=""></span>200m2</span>
+                            <span class="prop-price">4.100€/mes</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGINATION -->
+        <div class="pagination">
+            <button class="page-btn" type="button">‹</button>
+            <span class="page-numbers">1 - 2 - ... - 10</span>
+            <button class="page-btn" type="button">›</button>
+        </div>
+
+        <!-- CONTACT: below the gallery and its pagination -->
+        <section class="sales-contact" aria-labelledby="sales-contact-title">
+            <div class="wrap">
+                <div class="sales-contact-card">
+                    <div class="sales-contact-copy">
+                        <h2 id="sales-contact-title">¿No encuentras lo que estás buscando?</h2>
+                        <p>Cuéntanos cómo es la casa que tienes en mente. Te ayudamos a encontrarla.</p>
+                    </div>
+                    <a class="sales-contact-link" href="contacto.html">Contacta con nosotros</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
