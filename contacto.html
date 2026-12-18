@@ -593,6 +593,46 @@
             }
         }
     </style>
+    <style>
+        /* =========================
+           FOOTER LEGAL LINKS
+        ========================= */
+
+        .ft-legal {
+            max-width: 1336px;
+            margin: 28px auto 0;
+            padding: 20px 24px 0;
+            border-top: 1px solid rgba(255,255,255,.22);
+            display: flex;
+            justify-content: center;
+            gap: 12px 30px;
+            flex-wrap: wrap;
+        }
+
+            .ft-legal a {
+                font-size: 10.5px;
+                line-height: 1.6;
+                color: var(--white);
+                text-align: center;
+            }
+
+                .ft-legal a:hover {
+                    text-decoration: underline;
+                }
+
+                .ft-legal a:focus-visible {
+                    outline: 2px solid currentColor;
+                    outline-offset: 4px;
+                }
+
+        @media (max-width: 600px) {
+            .ft-legal {
+                margin: 24px 20px 0;
+                padding: 20px 0 0;
+                gap: 12px 22px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -765,6 +805,7 @@
 
             </div>
         </div>
+        <nav class="ft-legal" aria-label="Información legal"><a href="politica-de-cookies.html">Política de cookies</a><a href="politica-de-privacidad.html">Política de privacidad</a><a href="aviso-legal.html">Aviso legal</a></nav>
     </footer>
 
     <script>

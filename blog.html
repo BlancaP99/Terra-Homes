@@ -1645,6 +1645,46 @@
                     outline-offset: 5px;
                 }
     </style>
+    <style>
+        /* =========================
+           FOOTER LEGAL LINKS
+        ========================= */
+
+        .ft-legal {
+            max-width: 1336px;
+            margin: 28px auto 0;
+            padding: 20px 24px 0;
+            border-top: 1px solid rgba(255,255,255,.22);
+            display: flex;
+            justify-content: center;
+            gap: 12px 30px;
+            flex-wrap: wrap;
+        }
+
+            .ft-legal a {
+                font-size: 10.5px;
+                line-height: 1.6;
+                color: var(--white);
+                text-align: center;
+            }
+
+                .ft-legal a:hover {
+                    text-decoration: underline;
+                }
+
+                .ft-legal a:focus-visible {
+                    outline: 2px solid currentColor;
+                    outline-offset: 4px;
+                }
+
+        @media (max-width: 600px) {
+            .ft-legal {
+                margin: 24px 20px 0;
+                padding: 20px 0 0;
+                gap: 12px 22px;
+            }
+        }
+    </style>
 </head>
 
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -1723,6 +1763,7 @@
 
         </div>
     </div>
+        <nav class="ft-legal" aria-label="Información legal"><a href="politica-de-cookies.html">Política de cookies</a><a href="politica-de-privacidad.html">Política de privacidad</a><a href="aviso-legal.html">Aviso legal</a></nav>
 </footer>
 <script>
     const articles = [{ "slug": "destinos", "category": "Destinos", "title": "Madrid, barrio a barrio: encontrar tu forma de vivir", "dek": "La mejor dirección empieza por una pregunta: ¿cómo quieres que sea tu día a día?", "img": "imgs/img_about.jpg", "sections": [["Una dirección es mucho más que una ubicación", "Elegir una vivienda es también elegir dónde comprar el pan, por dónde caminar al final de la tarde y cuánto tiempo dedicar a los desplazamientos. Antes de mirar metros cuadrados, conviene dibujar una semana real: trabajo, planes, momentos de descanso y las personas con las que quieres estar cerca."], ["Mirar la calle, escuchar el barrio", "Una visita ofrece una primera impresión; volver en otro horario permite completarla. La luz, el tráfico y el movimiento de una calle cambian durante el día. Pasear por sus alrededores ayuda a entender si el ambiente acompaña tu ritmo, más allá de lo que transmite una fotografía."], ["El equilibrio entre conexión y calma", "La proximidad al transporte, los comercios y los espacios abiertos puede pesar tanto como una habitación adicional. Haz una lista breve de lo imprescindible y otra de lo deseable. Esa distinción facilita comparar viviendas sin perder de vista cómo vas a utilizarlas."], ["Tu próxima casa empieza fuera de casa", "El barrio adecuado es el que encaja contigo. Nuestra manera de acompañar la búsqueda comienza por entender tus hábitos, tus prioridades y lo que esperas de esta nueva etapa. Después llegan las direcciones: con contexto, con intención y con una idea más clara de lo que significa vivir bien."]], "layout": 0 }, { "slug": "inversiones", "category": "Inversiones", "title": "El valor de una vivienda está también en sus posibilidades", "dek": "Una mirada a la distribución, la conservación y la flexibilidad de los espacios.", "img": "imgs/casa-1.jpg", "sections": [["Leer el espacio con perspectiva", "Hay viviendas cuyo interés se entiende mejor al recorrerlas que al mirar su superficie. Una circulación sencilla, ventanas bien situadas o habitaciones que admiten diferentes usos pueden abrir posibilidades. El primer ejercicio consiste en distinguir lo que se puede transformar de lo que forma parte de la estructura del inmueble."], ["Lo visible y lo que queda detrás", "Pintura, mobiliario y acabados marcan una impresión inmediata. Instalaciones, aislamiento y conservación del edificio merecen una revisión aparte. Antes de plantear una reforma, una valoración técnica permite conocer el alcance de las actuaciones y establecer prioridades con más criterio."], ["Pensar en distintos momentos de vida", "Una estancia que hoy funciona como despacho puede convertirse después en dormitorio. Una distribución flexible ayuda a imaginar distintos usos sin depender de obras complejas. Esa adaptabilidad importa al evaluar una vivienda para un proyecto a largo plazo."], ["Construir una visión completa", "El precio de entrada es solo una parte del análisis. El presupuesto de adecuación, el mantenimiento y el tiempo disponible también intervienen. Cada inmueble merece un estudio propio, basado en documentación y en el estado real de la vivienda, antes de tomar una decisión."]], "layout": 1 }, { "slug": "comprar-vender", "category": "Comprar y vender", "title": "La primera visita: qué mirar más allá de las fotografías", "dek": "Una guía para observar, preguntar y salir de cada visita con una idea más clara.", "img": "imgs/casa-2.png", "sections": [["Antes de abrir la puerta", "Lleva anotadas tres prioridades y tus principales dudas. Revisar la distribución antes de la cita ayuda a orientar la visita. Deja también espacio para descubrir: algunas cualidades, como la sensación de amplitud o la conexión entre estancias, se perciben mejor en persona."], ["La luz, en primera persona", "Observa cómo entra la luz y qué relación tienen las ventanas con el exterior. Pregunta a qué hora se ha realizado la visita y cómo cambia la iluminación a lo largo del día. Si es posible, volver en otro momento aporta una visión más completa."], ["Una casa que funcione contigo", "Recorre la vivienda imaginando tus rutinas. Piensa dónde guardarías lo que utilizas a diario, cómo se organizaría la zona de trabajo y si el tamaño de las habitaciones encaja con tus muebles. La utilidad de cada espacio cuenta tanto como su apariencia."], ["Preguntar también forma parte de mirar", "Consulta el estado de las instalaciones, las actuaciones realizadas y la información disponible sobre el edificio. Anota las respuestas pendientes para revisarlas después. Una visita no tiene que resolverlo todo, pero sí ayudarte a decidir qué necesitas conocer mejor antes de avanzar."]], "layout": 2 }, { "slug": "arquitectura", "category": "Arquitectura e interiores", "title": "Materiales que hacen hogar: textura, luz y calma", "dek": "Maderas, tonos suaves y superficies que invitan a quedarse.", "img": "imgs/casa-3.jpg", "sections": [["El interior comienza con la luz", "Antes de elegir una paleta o un material, observa la luz natural. Su dirección y su intensidad modifican cómo se perciben los colores y las texturas. Trabajar con ella permite que el espacio encuentre un equilibrio propio, sin depender de una acumulación de recursos decorativos."], ["Una paleta que deja respirar", "Los tonos crema, arena y tierra permiten construir continuidad entre estancias. La riqueza puede venir del contraste entre una pared mate, una tela con cuerpo y una superficie de madera. Con pocos materiales bien combinados, el interior gana profundidad sin resultar recargado."], ["Lo que se toca también se habita", "El tirador de una puerta, el borde de una mesa o la tela de un sofá forman parte de la experiencia cotidiana. Elegir acabados pensando en su uso y mantenimiento ayuda a que la casa siga resultando cómoda con el paso del tiempo."], ["Dejar espacio a lo personal", "Un interior no necesita estar terminado de una vez. Libros, piezas encontradas y objetos con historia pueden convivir con una base serena. La personalidad aparece cuando la vivienda deja lugar a quien la habita: a sus gustos, a sus recuerdos y a sus cambios."]], "layout": 3 }, { "slug": "estilo-vida", "category": "Estilo de vida", "title": "El lujo cotidiano de tener un rincón para parar", "dek": "Pequeños espacios que cambian la manera de disfrutar una casa.", "img": "imgs/casa-1.jpg", "sections": [["Un lugar sin otra obligación", "Puede ser una butaca junto a la ventana, un banco en la terraza o un pequeño escritorio dedicado a escribir. Tener un rincón para detenerse no depende tanto de la superficie como de reservar una intención. Un espacio sencillo puede convertirse en el momento favorito del día."], ["Elegir lo esencial", "Un asiento cómodo, una luz agradable y una superficie donde apoyar un libro suelen ser un buen comienzo. La elección cambia según tus hábitos: leer, escuchar música o simplemente mirar hacia fuera. Diseñar alrededor de una actividad concreta ayuda a evitar objetos que ocupan sin aportar."], ["La casa en distintos horarios", "La iluminación puntual permite transformar un mismo espacio cuando termina el día. Una lámpara cerca del asiento o una luz tenue puede dar intimidad a una zona abierta. Conviene probar la posición y la intensidad hasta encontrar una atmósfera cómoda para el uso previsto."], ["Vivir mejor lo que ya tienes", "A veces basta con mover una pieza, despejar una esquina o acercarse a una ventana. Antes de añadir, mira de nuevo. Pensar la casa desde esos pequeños momentos ayuda a reconocer qué espacios disfrutas y cuáles podrían acompañarte de otra manera."]], "layout": 4 }];
