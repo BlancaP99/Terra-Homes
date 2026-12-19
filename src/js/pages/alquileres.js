@@ -3,18 +3,18 @@ const ROOT = document.body.dataset.root || "";
 const BRAND = document.body.dataset.brand || "Terra Homes";
 
 const monthNames = [
-    "January",
-    "February",
-    "March",
-    "April",
-    "May",
-    "June",
-    "July",
-    "August",
-    "September",
-    "October",
-    "November",
-    "December",
+    "Enero",
+    "Febrero",
+    "Marzo",
+    "Abril",
+    "Mayo",
+    "Junio",
+    "Julio",
+    "Agosto",
+    "Septiembre",
+    "Octubre",
+    "Noviembre",
+    "Diciembre",
 ];
 
 let currentDate = new Date();
@@ -52,19 +52,19 @@ function createCalendar(input) {
 
         let html = `
                 <div class="calendar-head">
-                    <button class="cal-btn" type="button" data-action="prev">‹</button>
+                    <button class="cal-btn" type="button" data-action="prev" aria-label="Mes anterior">‹</button>
                     <div class="calendar-title">${monthNames[month]} ${year}</div>
-                    <button class="cal-btn" type="button" data-action="next">›</button>
+                    <button class="cal-btn" type="button" data-action="next" aria-label="Mes siguiente">›</button>
                 </div>
 
                 <div class="calendar-week">
-                    <span>Mo</span>
-                    <span>Tu</span>
-                    <span>We</span>
-                    <span>Th</span>
-                    <span>Fr</span>
-                    <span>Sa</span>
-                    <span>Su</span>
+                    <span>lu</span>
+                    <span>ma</span>
+                    <span>mi</span>
+                    <span>ju</span>
+                    <span>vi</span>
+                    <span>sá</span>
+                    <span>do</span>
                 </div>
 
                 <div class="calendar-days">

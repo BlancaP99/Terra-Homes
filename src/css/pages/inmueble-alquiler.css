@@ -674,3 +674,211 @@ select {
         margin-left: auto;
     }
 }
+
+/* =========================================================
+   FORMULARIO CON CALENDARIO DE DISPONIBILIDAD
+========================================================= */
+
+.field label {
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.check-row a {
+    color: var(--brown);
+    text-decoration: underline;
+}
+
+.booking-dates {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+}
+
+.booking-date {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.booking-date-label {
+    min-height: 19px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--brown);
+    color: var(--white);
+    border-radius: 4px;
+    font-size: 10px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+.booking-date-value {
+    min-height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--cream);
+    border-radius: 4px;
+    font-size: 11.5px;
+    color: var(--black);
+}
+
+.availability {
+    margin-top: 4px;
+    background: var(--cream);
+    border-radius: 10px;
+    padding: 12px 14px 14px;
+}
+
+.availability-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.availability-month {
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--black);
+    text-transform: capitalize;
+}
+
+.availability-nav {
+    width: 26px;
+    height: 26px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--black);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.availability-nav:hover:not(:disabled) {
+    background: rgb(var(--brown-rgb) / 0.08);
+}
+
+.availability-nav:disabled {
+    opacity: 0.25;
+    cursor: default;
+}
+
+.availability-week,
+.availability-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    justify-items: center;
+}
+
+.availability-week {
+    margin-bottom: 6px;
+    font-size: 10.5px;
+    color: var(--black);
+}
+
+.availability-days {
+    row-gap: 6px;
+}
+
+.day {
+    width: 28px;
+    height: 28px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--black);
+    font-size: 11px;
+    line-height: 1;
+    cursor: pointer;
+    transition:
+        background 0.15s,
+        color 0.15s;
+}
+
+.day:hover:not(.is-busy):not(.is-outside):not(.is-start):not(.is-end) {
+    background: rgb(var(--brown-rgb) / 0.12);
+}
+
+.day:focus-visible {
+    outline: 2px solid var(--brown);
+    outline-offset: 1px;
+}
+
+/* No disponible: círculo gris tachado */
+.day.is-busy {
+    cursor: default;
+    color: rgb(var(--brown-rgb) / 0.75);
+    background:
+        linear-gradient(
+            to top right,
+            transparent calc(50% - 0.6px),
+            rgb(var(--brown-rgb) / 0.45) 50%,
+            transparent calc(50% + 0.6px)
+        ),
+        var(--tone-500);
+}
+
+/* Un día ocupado puede ser día de salida de la estancia */
+.day.is-busy.is-checkout {
+    cursor: pointer;
+}
+
+.day.is-outside {
+    visibility: hidden;
+}
+
+.day.is-range {
+    background: rgb(var(--brown-rgb) / 0.14);
+}
+
+.day.is-start,
+.day.is-end {
+    background: var(--brown);
+    color: var(--white);
+}
+
+.availability-legend {
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 10px;
+    color: var(--black);
+}
+
+.legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.legend-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--brown);
+}
+
+.legend-dot.is-busy {
+    background: var(--tone-500);
+}
+
+.availability-clear {
+    margin-left: auto;
+    border: 0;
+    background: none;
+    padding: 0;
+    font-size: 10px;
+    color: var(--black);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    cursor: pointer;
+}
+
+.availability-clear:hover {
+    color: var(--brown);
+}

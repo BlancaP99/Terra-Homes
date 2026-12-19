@@ -32,10 +32,15 @@
     --tone-300: #deccbd;
     --tone-400: #d8c6b7;
     --tone-500: #d4c4b4;
+    /* Logos recortados: Urban lleva la "b" alta, así que se dibuja un poco más alto para igualar "terra" */
+    --logo-ratio: 1;
+    /* Marrón de Terra Homes, para usarlo también dentro de Terra Urban */
+    --homes-brown: #5a210f;
 }
 
 /* Terra Urban: mismo diseño, gris en lugar de marrón y fondo claro */
 .theme-urban {
+    --logo-ratio: 1.15;
     --brown: #877b72;
     --brown-hover: #6f655d;
     --brown-rgb: 135 123 114;
@@ -155,11 +160,16 @@ ul {
     overflow: visible;
 }
 
-.nav-logo {
+.nav-brand {
+    display: flex;
+    align-items: center;
     height: 52px;
+}
+
+.nav-logo {
+    display: block;
+    height: calc(21px * var(--logo-ratio));
     width: auto;
-    transform: scale(1.35);
-    transform-origin: left center;
 }
 
 .nav-links {
@@ -250,11 +260,15 @@ ul {
 }
 
 .ft-logo-wrap {
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 68px;
 }
 
 .ft-logo {
-    height: 68px;
+    display: block;
+    height: calc(25px * var(--logo-ratio));
     width: auto;
     margin: 0 auto;
     filter: brightness(0) invert(1);
@@ -290,8 +304,12 @@ ul {
         min-height: 50px;
     }
 
-    .nav-logo {
+    .nav-brand {
         height: 46px;
+    }
+
+    .nav-logo {
+        height: calc(19px * var(--logo-ratio));
     }
 }
 
@@ -310,8 +328,12 @@ ul {
         box-shadow: 0 4px 16px rgba(60, 26, 10, 0.1);
     }
 
-    .nav-logo {
+    .nav-brand {
         height: 50px;
+    }
+
+    .nav-logo {
+        height: calc(20px * var(--logo-ratio));
     }
 
     .nav-links {
@@ -336,8 +358,12 @@ ul {
         justify-content: center;
     }
 
-    .ft-logo {
+    .ft-logo-wrap {
         height: 58px;
+    }
+
+    .ft-logo {
+        height: calc(21px * var(--logo-ratio));
     }
 
     .ft-nav {

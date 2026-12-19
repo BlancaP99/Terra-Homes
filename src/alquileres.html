@@ -1,4 +1,5 @@
 ---
+filters: true
 title: "Alquileres – Terra Homes"
 css: "alquileres"
 js: "alquileres"
@@ -9,7 +10,7 @@ js: "alquileres"
         <!-- TITLE -->
         <section class="page-head">
             <div class="wrap">
-                <h1 class="page-title">Rentals</h1>
+                <h1 class="page-title">Alquileres</h1>
             </div>
         </section>
 
@@ -21,30 +22,30 @@ js: "alquileres"
                     <div class="filters-grid-top">
 
                         <div class="filter-group date-wrap">
-                            <label class="filter-label" for="checkin">Check-in</label>
-                            <input class="date-trigger" id="checkin" type="text" placeholder="dd/mm/yyyy" readonly data-calendar="checkin">
+                            <label class="filter-label" for="checkin">Fecha de llegada</label>
+                            <input class="date-trigger" id="checkin" type="text" placeholder="dd/mm/aaaa" readonly data-calendar="checkin">
                             <svg class="date-icon" viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M7 2v2H5a2 2 0 0 0-2 2v2h18V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm14 8H3v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V10z" />
                             </svg>
                         </div>
 
                         <div class="filter-group date-wrap">
-                            <label class="filter-label" for="checkout">Check-out</label>
-                            <input class="date-trigger" id="checkout" type="text" placeholder="dd/mm/yyyy" readonly data-calendar="checkout">
+                            <label class="filter-label" for="checkout">Fecha de salida</label>
+                            <input class="date-trigger" id="checkout" type="text" placeholder="dd/mm/aaaa" readonly data-calendar="checkout">
                             <svg class="date-icon" viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M7 2v2H5a2 2 0 0 0-2 2v2h18V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm14 8H3v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V10z" />
                             </svg>
                         </div>
 
                         <div class="filter-group">
-                            <label class="filter-label" for="guests">Number of Guests</label>
+                            <label class="filter-label" for="guests">Número de huéspedes</label>
                             <select class="filter-select" id="guests">
                                 <option value=""></option>
-                                <option value="1">1 guest</option>
-                                <option value="2">2 guests</option>
-                                <option value="3">3 guests</option>
-                                <option value="4">4 guests</option>
-                                <option value="5">5+ guests</option>
+                                <option value="1">1 huésped</option>
+                                <option value="2">2 huéspedes</option>
+                                <option value="3">3 huéspedes</option>
+                                <option value="4">4 huéspedes</option>
+                                <option value="5">5+ huéspedes</option>
                             </select>
                         </div>
 
@@ -53,12 +54,12 @@ js: "alquileres"
                     <div class="filters-grid">
 
                         <div class="filter-group">
-                            <label class="filter-label" for="location">Location</label>
+                            <label class="filter-label" for="location">Población</label>
                             <input class="filter-input" id="location" type="text">
                         </div>
 
                         <div class="filter-group">
-                            <label class="filter-label">Floor Area</label>
+                            <label class="filter-label">Superficie</label>
                             <div class="range-row">
                                 <input class="filter-input" type="number" placeholder="Min">
                                 <input class="filter-input" type="number" placeholder="Max">
@@ -66,19 +67,19 @@ js: "alquileres"
                         </div>
 
                         <div class="filter-group">
-                            <label class="filter-label" for="bedrooms">Bedrooms</label>
+                            <label class="filter-label" for="bedrooms">Habitaciones</label>
                             <select class="filter-select" id="bedrooms">
                                 <option value=""></option>
-                                <option value="1">1 bedroom</option>
-                                <option value="2">2 bedrooms</option>
-                                <option value="3">3 bedrooms</option>
-                                <option value="4">4 bedrooms</option>
-                                <option value="5">5+ bedrooms</option>
+                                <option value="1">1 habitación</option>
+                                <option value="2">2 habitaciones</option>
+                                <option value="3">3 habitaciones</option>
+                                <option value="4">4 habitaciones</option>
+                                <option value="5">5+ habitaciones</option>
                             </select>
                         </div>
 
                         <div class="filter-group">
-                            <label class="filter-label">Price</label>
+                            <label class="filter-label">Precio</label>
                             <div class="range-row">
                                 <input class="filter-input" type="number" placeholder="Min €">
                                 <input class="filter-input" type="number" placeholder="Max €">
@@ -86,16 +87,181 @@ js: "alquileres"
                         </div>
 
                         <div class="filter-group">
-                            <label class="filter-label" for="reference">Reference No.</label>
+                            <label class="filter-label" for="reference">Nº Referencia</label>
                             <input class="filter-input" id="reference" type="text">
                         </div>
 
                     </div>
 
+                    <!-- BÚSQUEDA AVANZADA -->
+                    <div class="advanced-panel" id="advanced-panel">
+                        <div class="adv-row" style="--cols: 5.6fr 1fr 2.2fr">
+                            <div class="advanced-group wide" role="group" aria-labelledby="adv-caracteristicas">
+                                <div class="advanced-title" id="adv-caracteristicas">Características</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="ascensor"><span>Ascensor</span></label>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="aseo"><span>Aseo</span></label>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="balcon"><span>Balcón</span></label>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="cocina-equipada"><span>Cocina equipada</span></label>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="garaje"><span>Garaje</span></label>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="parking"><span>Parking</span></label>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="trastero"><span>Trastero</span></label>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="lavanderia"><span>Lavandería</span></label>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="armarios-empotrados"><span>Armarios empotrados</span></label>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="mascotas-permitidas"><span>Mascotas permitidas</span></label>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="gimnasio"><span>Gimnasio</span></label>
+                                    <span aria-hidden="true"></span>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="lavavajillas"><span>Lavavajillas</span></label>
+                                    <label class="check-option"><input type="checkbox" name="caracteristicas" value="wifi"><span>Wifi</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group" role="group" aria-labelledby="adv-amueblado">
+                                <div class="advanced-title" id="adv-amueblado">Amueblado</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="amueblado" value="no"><span>No</span></label>
+                                    <label class="check-option"><input type="checkbox" name="amueblado" value="si"><span>Sí</span></label>
+                                    <label class="check-option"><input type="checkbox" name="amueblado" value="solo-cocina-equipada"><span>Solo cocina equipada</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group" role="group" aria-labelledby="adv-portero">
+                                <div class="advanced-title" id="adv-portero">Portero</div>
+                                <div class="advanced-checks" style="--rows: 2">
+                                    <label class="check-option"><input type="checkbox" name="portero" value="24h"><span>24h</span></label>
+                                    <label class="check-option"><input type="checkbox" name="portero" value="no"><span>No</span></label>
+                                    <label class="check-option"><input type="checkbox" name="portero" value="horario-comercial"><span>Horario comercial</span></label>
+                                    <label class="check-option"><input type="checkbox" name="portero" value="si"><span>Sí</span></label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="adv-row" style="--cols: 1fr 1fr 1fr 1fr 2.1fr 1fr 1fr">
+                            <div class="advanced-group" role="group" aria-labelledby="adv-terraza">
+                                <div class="advanced-title" id="adv-terraza">Terraza</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="terraza" value="abierta"><span>Abierta</span></label>
+                                    <label class="check-option"><input type="checkbox" name="terraza" value="acristalada"><span>Acristalada</span></label>
+                                    <label class="check-option"><input type="checkbox" name="terraza" value="no"><span>No</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group" role="group" aria-labelledby="adv-piscina">
+                                <div class="advanced-title" id="adv-piscina">Piscina</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="piscina" value="comunitaria"><span>Comunitaria</span></label>
+                                    <label class="check-option"><input type="checkbox" name="piscina" value="privada"><span>Privada</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group" role="group" aria-labelledby="adv-calefaccion">
+                                <div class="advanced-title" id="adv-calefaccion">Calefacción</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="calefaccion" value="central"><span>Central</span></label>
+                                    <label class="check-option"><input type="checkbox" name="calefaccion" value="individual"><span>Individual</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group" role="group" aria-labelledby="adv-jardin">
+                                <div class="advanced-title" id="adv-jardin">Jardín</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="jardin" value="comunitario"><span>Comunitario</span></label>
+                                    <label class="check-option"><input type="checkbox" name="jardin" value="privado"><span>Privado</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group" role="group" aria-labelledby="adv-aire">
+                                <div class="advanced-title" id="adv-aire">Aire acondicionado</div>
+                                <div class="advanced-checks" style="--rows: 2">
+                                    <label class="check-option"><input type="checkbox" name="aire" value="aerotermia"><span>Aerotermia</span></label>
+                                    <label class="check-option"><input type="checkbox" name="aire" value="split"><span>Split</span></label>
+                                    <label class="check-option"><input type="checkbox" name="aire" value="conducto"><span>Conducto</span></label>
+                                    <label class="check-option"><input type="checkbox" name="aire" value="suelo-refrescante"><span>Suelo refrescante</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group" role="group" aria-labelledby="adv-persianas">
+                                <div class="advanced-title" id="adv-persianas">Persianas</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="persianas" value="contraventanas"><span>Contraventanas</span></label>
+                                    <label class="check-option"><input type="checkbox" name="persianas" value="no"><span>No</span></label>
+                                    <label class="check-option"><input type="checkbox" name="persianas" value="si"><span>Sí</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group" role="group" aria-labelledby="adv-cocina">
+                                <div class="advanced-title" id="adv-cocina">Tipo cocina</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="cocina" value="americana"><span>Americana</span></label>
+                                    <label class="check-option"><input type="checkbox" name="cocina" value="individual"><span>Individual</span></label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="adv-row" style="--cols: 1.15fr 6.3fr 1.15fr">
+                            <div class="advanced-group" role="group" aria-labelledby="adv-tipo-calefaccion">
+                                <div class="advanced-title" id="adv-tipo-calefaccion">Tipo de calefacción</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="tipo-calefaccion" value="aerotermia"><span>Aerotermia</span></label>
+                                    <label class="check-option"><input type="checkbox" name="tipo-calefaccion" value="electrica"><span>Eléctrica</span></label>
+                                    <label class="check-option"><input type="checkbox" name="tipo-calefaccion" value="gas"><span>Gas</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group wide" role="group" aria-labelledby="adv-planta">
+                                <div class="advanced-title" id="adv-planta">Planta</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="planta" value="0"><span>0</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="1"><span>1</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="11"><span>11</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="15"><span>15</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="1o"><span>1º</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="2"><span>2</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="3"><span>3</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="3o"><span>3º</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="4"><span>4</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="5"><span>5</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="6"><span>6</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="7"><span>7</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="9"><span>9</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="bajo"><span>Bajo</span></label>
+                                    <label class="check-option"><input type="checkbox" name="planta" value="atico"><span>Ático</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group" role="group" aria-labelledby="adv-lavadora">
+                                <div class="advanced-title" id="adv-lavadora">Lavadora/secadora</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="lavadora" value="combinada"><span>Combinada</span></label>
+                                    <label class="check-option"><input type="checkbox" name="lavadora" value="lavadora"><span>Lavadora</span></label>
+                                    <label class="check-option"><input type="checkbox" name="lavadora" value="lavadora-y-secadora-independientes"><span>Lavadora y secadora independientes</span></label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="adv-row" style="--cols: 3fr 1fr 2fr">
+                            <div class="advanced-group wide" role="group" aria-labelledby="adv-orientacion">
+                                <div class="advanced-title" id="adv-orientacion">Orientación</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="orientacion" value="este"><span>Este</span></label>
+                                    <label class="check-option"><input type="checkbox" name="orientacion" value="noreste"><span>Noreste</span></label>
+                                    <label class="check-option"><input type="checkbox" name="orientacion" value="noroeste"><span>Noroeste</span></label>
+                                    <label class="check-option"><input type="checkbox" name="orientacion" value="norte"><span>Norte</span></label>
+                                    <label class="check-option"><input type="checkbox" name="orientacion" value="oeste"><span>Oeste</span></label>
+                                    <label class="check-option"><input type="checkbox" name="orientacion" value="sur"><span>Sur</span></label>
+                                    <label class="check-option"><input type="checkbox" name="orientacion" value="sureste"><span>Sureste</span></label>
+                                    <label class="check-option"><input type="checkbox" name="orientacion" value="suroeste"><span>Suroeste</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group" role="group" aria-labelledby="adv-vivienda">
+                                <div class="advanced-title" id="adv-vivienda">Vivienda<br>(interior/exterior)</div>
+                                <div class="advanced-checks">
+                                    <label class="check-option"><input type="checkbox" name="vivienda" value="externo"><span>Externo</span></label>
+                                    <label class="check-option"><input type="checkbox" name="vivienda" value="interno"><span>Interno</span></label>
+                                    <label class="check-option"><input type="checkbox" name="vivienda" value="desconocido"><span>Desconocido</span></label>
+                                </div>
+                            </div>
+                            <div class="advanced-group" role="group" aria-labelledby="adv-banos">
+                                <div class="advanced-title" id="adv-banos">Baños</div>
+                                <div class="range-row">
+                                    <input class="filter-input" type="number" name="banos-min" placeholder="Min" aria-label="Baños mínimo">
+                                    <input class="filter-input" type="number" name="banos-max" placeholder="Max" aria-label="Baños máximo">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                     <div class="filters-actions">
-                        <button class="btn-outline" type="button">Advanced Search</button>
+                        <button class="btn-outline" id="advanced-toggle" type="button" aria-controls="advanced-panel" aria-expanded="false">Búsqueda avanzada</button>
                         <div></div>
-                        <button class="btn-outline" type="reset">Clear Filters</button>
+                        <button class="btn-outline" type="reset">Borrar filtros</button>
                     </div>
                 </form>
 

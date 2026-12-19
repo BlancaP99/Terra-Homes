@@ -13,6 +13,9 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="{{ b.root }}css/global.css">
+{%- if filters %}
+    <link rel="stylesheet" href="{{ b.root }}css/filters.css">
+{%- endif %}
 {%- if css %}
     <link rel="stylesheet" href="{{ b.root }}css/pages/{{ css }}.css">
 {%- endif %}
@@ -29,6 +32,9 @@
 {% include "footer.njk" %}
 
 <script src="{{ b.root }}js/site.js"></script>
+{%- if filters %}
+<script src="{{ b.root }}js/filters.js"></script>
+{%- endif %}
 {%- if js %}
 <script src="{{ b.root }}js/pages/{{ js }}.js"></script>
 {%- endif %}

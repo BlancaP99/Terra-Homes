@@ -23,14 +23,14 @@ export default {
     homes: {
       name: "Terra Homes",
       root: "",
-      logo: "imgs/MARRON.png",
+      logo: "imgs/MARRON-logo.png",
       logoAlt: "Terra Homes Real Estate",
       favicon: "imgs/favicon-homes.png",
     },
     urban: {
       name: "Terra Urban",
       root: "../",
-      logo: "imgs/urban-gris.png",
+      logo: "imgs/urban-gris-logo.png",
       logoAlt: "Terra Urban Real Estate",
       favicon: "imgs/favicon-urban.png",
     },

@@ -403,9 +403,11 @@ input {
 }
 
 .banner-card {
+    /* Color del banner: gris Terra Urban por defecto, marrón Terra Homes con .banner-card--homes */
+    --banner-rgb: 135 123 114;
     max-width: 1100px;
     margin: 0 auto;
-    background: var(--terra-grey);
+    background: rgb(var(--banner-rgb));
     border-radius: var(--r-lg);
     overflow: hidden;
     display: grid;
@@ -463,9 +465,9 @@ input {
     inset: 0;
     background: linear-gradient(
         to right,
-        var(--terra-grey) 0%,
-        rgba(135, 123, 114, 0.65) 35%,
-        rgba(135, 123, 114, 0) 100%
+        rgb(var(--banner-rgb)) 0%,
+        rgb(var(--banner-rgb) / 0.65) 35%,
+        rgb(var(--banner-rgb) / 0) 100%
     );
     z-index: 1;
     pointer-events: none;
@@ -767,10 +769,10 @@ input {
     .banner-photo::before {
         background: linear-gradient(
             to bottom,
-            var(--terra-grey) 0%,
-            rgba(135, 123, 114, 0.96) 42%,
-            rgba(135, 123, 114, 0.72) 68%,
-            rgba(135, 123, 114, 0.12) 100%
+            rgb(var(--banner-rgb)) 0%,
+            rgb(var(--banner-rgb) / 0.96) 42%,
+            rgb(var(--banner-rgb) / 0.72) 68%,
+            rgb(var(--banner-rgb) / 0.12) 100%
         );
     }
 
@@ -784,4 +786,9 @@ input {
     .nl {
         padding-bottom: 52px;
     }
+}
+
+/* Banner de la landing de Terra Urban que lleva a Terra Homes: con el marrón de Terra Homes */
+.banner-card--homes {
+    --banner-rgb: 90 33 15;
 }

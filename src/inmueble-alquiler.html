@@ -133,38 +133,80 @@ js: "inmueble-alquiler"
                         <p>El edificio, con una única vivienda por planta, ofrece privacidad absoluta y tranquilidad. Cuenta con ascensor principal y ascensor de servicio, además de un trastero en la misma finca y una plaza de garaje situada en el edificio contiguo, incluida en el precio.</p>
                     </article>
 
-                    <aside class="contact-card">
-                        <h2 class="form-title">Más información</h2>
-                        <p>Si desea más información de este inmueble, complete los datos a continuación.</p>
+                    <aside class="contact-card" aria-labelledby="form-title">
+                        <h2 class="form-title" id="form-title">Más información</h2>
+                        <p>Si desea más información de este inmueble,<br>complete los datos a continuación.</p>
+
+                        <!-- Días ocupados de este inmueble: [entrada, salida] en formato AAAA-MM-DD.
+                             El día de salida queda libre para una nueva llegada. -->
+                        <script type="application/json" id="disponibilidad">
+                            { "ocupado": [["2026-12-23", "2027-01-15"], ["2027-02-06", "2027-02-14"], ["2027-03-20", "2027-03-29"]] }
+                        </script>
 
                         <form class="contact-form" onsubmit="return false;">
+                            <div class="booking-dates">
+                                <div class="booking-date">
+                                    <span class="booking-date-label" id="label-llegada">Llegada</span>
+                                    <output class="booking-date-value" id="valor-llegada" aria-labelledby="label-llegada">—</output>
+                                </div>
+                                <div class="booking-date">
+                                    <span class="booking-date-label" id="label-salida">Salida</span>
+                                    <output class="booking-date-value" id="valor-salida" aria-labelledby="label-salida">—</output>
+                                </div>
+                                <input type="hidden" name="llegada" id="llegada">
+                                <input type="hidden" name="salida" id="salida">
+                            </div>
+
+                            <div class="availability" id="availability">
+                                <div class="availability-head">
+                                    <button class="availability-nav" type="button" data-move="-1" aria-label="Mes anterior">‹</button>
+                                    <h3 class="availability-month" id="availability-month" aria-live="polite"></h3>
+                                    <button class="availability-nav" type="button" data-move="1" aria-label="Mes siguiente">›</button>
+                                </div>
+                                <div class="availability-week" aria-hidden="true">
+                                    <span>lu</span><span>ma</span><span>mi</span><span>ju</span><span>vi</span><span>sá</span><span>do</span>
+                                </div>
+                                <div class="availability-days" id="availability-days"></div>
+                            </div>
+
+                            <div class="availability-legend">
+                                <span class="legend-item"><span class="legend-dot"></span>Disponible</span>
+                                <span class="legend-item"><span class="legend-dot is-busy"></span>No disponible</span>
+                                <button class="availability-clear" type="button" id="availability-clear">Limpiar fechas</button>
+                            </div>
+
                             <div class="field">
                                 <label for="name">Nombre</label>
-                                <input id="name" type="text">
+                                <input id="name" name="nombre" type="text" autocomplete="given-name" required>
                             </div>
 
                             <div class="field">
                                 <label for="surname">Apellido</label>
-                                <input id="surname" type="text">
+                                <input id="surname" name="apellido" type="text" autocomplete="family-name">
                             </div>
 
                             <div class="field">
                                 <label for="email">E-mail</label>
-                                <input id="email" type="email">
+                                <input id="email" name="email" type="email" autocomplete="email" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="phone">Teléfono</label>
+                                <input id="phone" name="telefono" type="tel" autocomplete="tel">
                             </div>
 
                             <div class="field">
                                 <label for="message">Mensaje</label>
-                                <textarea id="message"></textarea>
+                                <textarea id="message" name="mensaje"></textarea>
                             </div>
 
                             <label class="check-row">
-                                <input type="checkbox">
-                                <span>He leído y acepto la Política de Privacidad</span>
+                                <input type="checkbox" name="privacidad" required>
+                                <span>He leído y acepto la <a href="politica-de-privacidad.html">Política de Privacidad</a></span>
                             </label>
 
                             <label class="check-row">
-                                <input type="checkbox">
+                                <input type="checkbox" name="comunicaciones">
                                 <span>Quiero recibir comunicaciones de Terra Homes</span>
                             </label>
 
